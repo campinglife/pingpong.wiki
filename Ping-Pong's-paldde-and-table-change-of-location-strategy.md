@@ -8,7 +8,7 @@ Ping Pong established its brand that was state Now just. The arrangement served 
 
 "We had been encouraged to have a nose about Bristol from town council. We believed Cabot Circus [a mixed-use improvement home to quite a few big restaurant brands] could be ideal, but after spending a Friday there we are not so convinced," states Sagiryan, who's surprisingly candid about his regional bookings. Artem Sagiryan rolls his eyes and pokes a chopstick. This doughy mass is currently causing difficulties: a few clients are eating.
 
-![](https://lh3.googleusercontent.com/8yzaN-oLfucIHaphP2ldW91VeFxfZt_qD-rjgx9RgEPXoe__7FOHc_iKziLYscnROwQN4aAuR7kRuXrKVEL3awJQQPluobsZCp5grRIWtcy7h5DzrtdjBZLbbNb5NaLc5BXuh3W1JVpMYFxud7quaTFE0NatH455GLjIDQcggGi5Oo1UUdjlAT9dSlOBdkvBQDXbJODPzv25T8s0v3-vbQjot8DIUMdOBMWCAk5ajDNan8Hz7rnRwJbzFk1m-R5miEyvFkOQoNKj38J1T6YOQCKIaEwRbyMnaq_uChFJfTPqj8g9WmjQuN3T-zw0suX7-wTfjADbkmRdQCfx8lZB5yD9bIg-CTpsvTJx15KB9w_1yof_7EfzzZXYEW9yHoA4F9nqbMMEwfiO1RQ3dO0uNcJi55Jr_VJz2k0uTaZlTZospNW0w3vHY1HDHr9hUqu80-oLzd-hy7eG439D9uMkBODSjf387YsmcWSWo7ejWuHP7ocvR_r7jnSOD9132K2oNkIIXFkbE70eLJ-W2CrRP2aWcjF7m-sBk8BX9xWRnu_z9EibU19K3l4UBbFQ_vesJuT386wWaer_T2PAaYVXXpYMwIKxkRzbu8BNrCVMMg=w799-h456-no)
+![](https://2.bp.blogspot.com/-X_ewvwLvMRk/WjZxRvqJ-hI/AAAAAAAAAJs/fqtyF8V5dEEe835AtOe-DT-vhoN0otTyACLcBGAs/s1600/paddle-verry-nice.jpg)
 
 There'll be some bank involvement, although cash flow will funds New branches.
 
@@ -31,7 +31,7 @@ The top casual set submitted a 1.8m [pounds sterling] reduction in its fiscal ye
 
 Last year, the latter abandoned and afterwards Sagiryan was installed as interim CEO. He's worked throughout the Ping Pong company, initially on the frontline with charms in the kitchen and around the ground though just in his early 30s, and latterly operating his very own branch. In between time-outs for an MBA along with a brief spell after in the footsteps of his dad as an investment banker at Russia, he's also held several head-office roles within the category, such as food and drink processes, IT and advertising, franchise and global marketplace service.
 
-![](https://lh3.googleusercontent.com/NEd1YcXiPuOmBmbt4XXyHnZ08-N8SEAwcCEOgpZy3FCG4Q3u1BMjlcVUE2ug1xoHG5OwhLiROaJCXJyo6ozOevmBejgLAT2CRPHPd1DxPpekXIAFtwJc6xK1yk5Y-GYKkemUcQqTcxna8IcIrS8Kx2f9Y8HTOgj50x4gymHFum3gOYBC5PTuLFCmk4xUG9sYumAVWaqn6hb_gcEnQXkT8wUfYaKeUEWsofjLhXQg-CZwUTF9Wjr0-iJAgmdKjghta6KE-eqipPYmS9sLtZf5Ta5AJB_gubKai0GfBGY75eXHtgNsI5-6p-5ex71k2dvpw39_KbKo9QovKQGlMryS3qS2TaYL2CWtazyjw290nP-MeI7XxD1CPsQYVb6V4FsZjQR75nHfQ1fs3JN3GtZK0O649sfIrp4rK-uryWlAKpPi9AJIvnUrBua31utMO9zDXzTsep6SKG6Iyxm8kotGgM5hXHVApIkBK3PkLPoieUHixb4I_FNB-C65C2T8zIDSFaoV1NXOMAuXToabWvabiISJKJxqKxK6DnUf1iOzkrnrUf2ku_Lw-nDGpFjkhFadtCv-BCczz6rZt3wAju6zTm-3RagRoIfO7bQHm3LRaA=w800-h450-no)
+![](https://4.bp.blogspot.com/-IouPGtNpB6c/WjZxSMuzXTI/AAAAAAAAAJw/AMFan63TocUtVwwsNDAJIJA6rNLjrMm_gCLcBGAs/s1600/ping-pong-paddle-on-table.jpg)
 
 Many would agree that things are looking up a little. Losses narrowed significantly annually to 296,000 [pounds sterling] and also the 10-year-old team has hailed the start of a new age and declared its intention to attract dim sum to a nationwide audience following a decade of working exclusively within the funding.
 
