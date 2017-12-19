@@ -12,7 +12,7 @@ Most kids with disabilities attended schools when I was a young child. I was ble
 Obviously, my college had one or two bullies. However, you don't need to have a handicap to encounter teasing. For the most part the children and my instructors were in trying to find out strategies for me to be contained encouraging. I have involved in as many activities as you can. I played touch football; so that I had been the quarterback, I had a fantastic arm. I played with baseball. I hit and let somebody else or pitched. Children can be quite creative.
 Spirit of rivalry
 
-![](https://lh3.googleusercontent.com/8cRuuePWTdBhUFRQmbSvYM2ArSU7CFUttzfScEibpwgGJwO3KzRbXGFbcpKK2Q0pIyP93iIlpEs50LOTl3VbNyinUJNf6bNorTyZCcQGaZlzl-DfKwVv-DVUJ4gcFjneFYfKL7izbzt79YJvrUozXF2768hXaWhJb6dAZEebxVKmbL6XvR5Gw4Q_wOC_2KKOFSFWIXSFj2y8Z58L01jL7gP-041jacfjOsN37tpP4DfoGGtL_o6s0LP105HBWJUKvD_SLffhtJL9TQzYCpYOwsuN51pH-MscPbvMHmN3Q7F_WvTW9xJtdS7P6KMcn-fWQizqBb2h-hXGFXEu9VPVMp9ev2JIWeVEEyrzA_DdZ_oL6cpXiR0knVtsP7-0uPA2LPbPFjVaG0R0giguQgLt5Syjn_cNxOpBFmQqygVMeUkbh2s9Pen3_Zd5yF13hM9pAj85qIgqtXhl7uuGwhd8N9QW61XnNtvVPWlgBh1-vDHvkAobxGu-s7owz6ihiqkJbaPgEjBH0PtmvKJypAAaHvAA8QAoWZDOa11_rbW7UaNfKjRVcriBpA0ZPs6ISz7GuKu7uZ2fhPR4qSTJD3_CkG9i4TI_w-2WfTjc3kCSag=w800-h360-no)
+![](https://4.bp.blogspot.com/-s3mFPHOCVKI/WjZxUi5gdTI/AAAAAAAAAKA/Yu4AJpEkFB0oO-s080FpAEYAN9p_H5L1ACLcBGAs/s1600/table-tennis-and-ball.jpg)
 
 I have always been aggressive. A number of that comes from needing to attempt to make my place and never having to maintain my own. That spirit carried over into sports.
 
@@ -35,7 +35,7 @@ In singles, I competed in my first Paralympics, which makes it into the finals. 
 
 In addition, I compete against people. In reality, nearly all of my play for a junior was in tournaments to get "stand-up players." I had been rated among the top 10 juniors.
 
-![](https://lh3.googleusercontent.com/TFn0CQr1n4gS9gs1qXrgB-FweVBlN9vorZdfgAoAnOL1oHGpLb1to2KrC7MU2PPGOdarRh9UsMLq1Af9WB5zPozFFXLMj1csppu8iXS7Q5Tc0SHBALi0kcxXnFb089GAm48Xi7iL4PG2WrTtr0NiSIj0LNz7lTLOFQt4OjY302LymwwAIoea93t7P9Rl0rAfJa5Id8LYffYXZXp5csW-MWGPo18jg3r7IJ4nPJhe-0oB8SZT6KX9ARyB_b9HCPu7Of6YQbYW0jAxBxPqjpHz8221AkDcJfrsDcEHC1DQlRTawNCx4Etmk967rpri3-HIr_Q6_Exd-f3x2TWSVaMhgjJ_e4JIEnb_4OSuTjj3U6sFFUYTdXzAbVM7ODAfC-dP00bHQbKxYqUb7_5_ARXZKSOUz2RQ9BoV7sICGoN6TSnPh6oMLhiFfaN2YSR46nrshRLCkqPuKiQBM4G3tL5NBsSqtCIlhQIpT9AqZfnsNVRqQGpln8TLlDS0hgA627tpNzhk2Im4A8BSHiOFT05P10qFNZvrtkl-SesHQLkqqg-DcEd-KoxN0ZXSulhtLb6KnJOPpwA2U60elJ2I5nEnOKhT9P2BbLOmk4OXFPI3qg=w800-h532-no)
+![](https://2.bp.blogspot.com/-H1CRadrwXac/WjZxWkquaJI/AAAAAAAAAKE/5Y7pLeGCwiATFQmWFESayej7tY5phzLtwCLcBGAs/s1600/table-tennis-fighting.jpg)
 
 From a competitive perspective, I wish to beat on the guy if he is sitting down, standing up or standing on his mind. When it lands in my side of this table is hitting at the ball. If anything, the contest can be challenging for the player if he and I are playing for the very first time. On occasion a participant will presume that my handicap makes me more easy to conquer. That idea is quickly dispelled!
 
